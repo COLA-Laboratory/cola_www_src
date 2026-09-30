@@ -2,7 +2,8 @@
 {{- $label := or (.Get "label") "Cited by" -}}
 {{- if not $doi -}}<span class="pub-citation pub-citation-error">citation unavailable</span>{{- else -}}
   {{- $url := printf "https://api.openalex.org/works/https://doi.org/%s" $doi -}}
-  {{- with try (resources.GetRemote $url) -}}
+  {{- $options := dict "key" (print $url (now.Format "2006-01-02")) "timeout" "20s" -}}
+  {{- with try (resources.GetRemote $url $options) -}}
     {{- with .Err -}}<span class="pub-citation pub-citation-error">citation unavailable</span>{{- else with .Value -}}
       {{- $work := . | transform.Unmarshal -}}
       {{- if isset $work "cited_by_count" -}} | <span class="pub-citation" title="Citation count from OpenAlex"><i class='fa fa-bar-chart-o' style='font-size:16px'></i> {{ $label }} {{ index $work "cited_by_count" }}</span>{{- else -}}<span class="pub-citation pub-citation-error">citation unavailable</span>{{- end -}}

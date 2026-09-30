@@ -82,7 +82,21 @@ Just make your changes. Then run:
 bash deploy.sh
 ```
 
-To deploy your changes. You will need your GitHub username and password or authentication token.
+To deploy your changes. Both repositories need working GitHub push authentication.
+The script checks push access before building or creating commits.
+
+When using HTTPS, enter your GitHub username at the username prompt and a
+personal access token at the password prompt. GitHub account passwords are not
+accepted for Git operations. A fine-grained token must grant **Contents: Read
+and write** access to both `COLA-Laboratory/cola_www_src` and
+`COLA-Laboratory/COLA-Laboratory.github.io`.
+Choose a limited expiration, such as **30 days**. Organization token lifetime
+policies can reject a valid token if its expiration is too far in the future;
+`COLA-Laboratory` currently requires a lifetime of no more than **366 days**.
+See [GitHub's authentication guide](https://docs.github.com/en/get-started/git-basics/why-is-git-always-asking-for-my-credentials).
+
+If a push fails after a commit has been created, the commit remains local.
+Fix authentication and rerun `./deploy.sh` to retry the deployment.
 
 ## 4. Trouble Shooting
 
@@ -111,8 +125,6 @@ The link between `cola_www_src` and `COLA-Laboratory.github.io` is essential to 
     - In your command line, run `cat .gitmodules`. 
     - In your command line, run `git submodule status`. You should see non-empty outputs for these two commands. Alternatively, you could manually check the `gitmodules` and `git/config` file to see information about the submodules.
     - You should also be able to see, in the GitHub page, the `public` folder is linked to the `COLA-Laboratory.github.io` repository now with special icon.
-
-
 
 
 

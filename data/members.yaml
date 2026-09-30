@@ -92,32 +92,15 @@ current_sections:
           -
             label: "Explainable AI agents"
       -
-        name: "Mingyu Huang"
+        name: "Mingchen Xu"
         image: "/media/default.jpeg"
         image_width: 120
         image_height: 120
-        role: "Research Associate"
-        period: "2025–present"
-        start_sort: "2025-11"
+        period: "May 2026–present"
+        start_sort: "2026-05"
         interests:
           -
-            label: "XAI"
-            full: "Explainable artificial intelligence"
-          -
-            label: "agentic systems"
-          -
-            label: "landscape analysis"
-      -
-        name: "Thomas Chambers"
-        image: "/media/default.jpeg"
-        image_width: 120
-        image_height: 120
-        role: "Research Associate"
-        period: "2026–present"
-        start_sort: "2026-01"
-        interests:
-          -
-            label: "cell segmentation"
+            label: "multimodal 3D RNA structure"
   -
     key: "phd-students"
     title: "PhD Students"
@@ -125,6 +108,17 @@ current_sections:
     columns: 2
     sort_by: "start_sort"
     members:
+      -
+        name: "Thomas Chambers"
+        image: "/media/default.jpeg"
+        image_width: 120
+        image_height: 120
+        role: "PhD Student"
+        period: "2026–present"
+        start_sort: "2026"
+        interests:
+          -
+            label: "explainable AI"
       -
         name: "Yuan Li"
         image: "/media/default.jpeg"
@@ -277,6 +271,18 @@ current_sections:
     members: []
 
 alumni:
+  -
+    key: "research-staff"
+    title: "Research Staff"
+    sort_by: "end_sort"
+    members:
+      -
+        name: "Mingyu Huang"
+        period: "2025–2026"
+        end_sort: "2026"
+        role: "Research Associate"
+        career:
+          - "DPhil, University of Oxford"
   -
     key: "phd-graduates"
     title: "PhD Graduates"

@@ -16,6 +16,12 @@ git -C public fetch origin main
 git -C public switch main 2>/dev/null || git -C public checkout main
 git -C public pull --ff-only origin main
 
+# Verify push authentication for both repositories before building or committing.
+# --dry-run checks the push without publishing any changes.
+printf "Checking push access for both repositories...\n"
+git -C public push --dry-run origin main
+git push --dry-run origin main
+
 # Build the project.
 hugo # if using a theme, replace with `hugo -t <YOURTHEME>`
 

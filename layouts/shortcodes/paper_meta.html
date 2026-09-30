@@ -100,7 +100,9 @@
 
 {{- if $lookupDoi -}}
   {{- $openalexURL := printf "https://api.openalex.org/works/https://doi.org/%s" $lookupDoi -}}
-  {{- with try (resources.GetRemote $openalexURL) -}}
+  {{- /* Refresh citation data on the first build of each day. */ -}}
+  {{- $openalexOptions := dict "key" (print $openalexURL (now.Format "2006-01-02")) "timeout" "20s" -}}
+  {{- with try (resources.GetRemote $openalexURL $openalexOptions) -}}
     {{- with .Value -}}
       {{- $openalex = . | transform.Unmarshal -}}
     {{- end -}}
@@ -130,7 +132,8 @@
 
 {{- if and (eq (len $openalex) 0) $lookupTitle -}}
   {{- $openalexSearchURL := printf "https://api.openalex.org/works?per-page=10&search=%s" ($lookupTitle | urlquery) -}}
-  {{- with try (resources.GetRemote $openalexSearchURL) -}}
+  {{- $openalexOptions := dict "key" (print $openalexSearchURL (now.Format "2006-01-02")) "timeout" "20s" -}}
+  {{- with try (resources.GetRemote $openalexSearchURL $openalexOptions) -}}
     {{- with .Value -}}
       {{- $openalexResponse := . | transform.Unmarshal -}}
       {{- with index $openalexResponse "results" -}}

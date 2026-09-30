@@ -30,6 +30,10 @@ I plan to redesign our lab's scientific story. However, it has been much slower 
 
 {{< tab "Sep" >}}
 
+- Delighted to share that we have been awarded 700,000 GPU hours on Isambard-AI through the UKRI AI Research Resource (AIRR) AI Open Access programme. 😀  Fewer than 10% applications were successful in this round. We will develop and test scaling laws that capture how evolutionary diversity and experimental measurements affect RNA foundation model performance, supporting research on crop resilience. Many thanks to my COLALab team and collaborators at the Earlham Institute, John Innes Centre and University of Exeter, and to UKRI AIRR and Isambard-AI for their support. <i class='fa fa-calendar' style='font-size:19px'></i> Sep 30 
+
+- My appointment as an Honorary Professor of Computer Science at the University of Exeter has been officially approved. I'm truly grateful for the recognition of my career at Exeter, where I developed my group from scratch and myself also grows from a novice to a Professor. Looking forward to continuing my connections and collaboration at Exeter. <i class='fa fa-calendar' style='font-size:19px'></i> Sep 30  
+
 - We have three papers accepted in [NeurIPS 2026](https://neurips.cc/). Congratulations to Shiting, Wanli and Tianmeng! In particular, Shiting's work and Wanli's explored two new directions for our lab. Shiting is on model merging, which I believe there is a huge potential for evolutionary (multi-objective) optimization, while Wanli developed one of the very few models for RNA 3D ensemble generation. Tianmeng has consolidated his position in RNA 3D inverse design (you will be a stellar in this area). His new model 2D-3D co-design will be in the top of the leaderboard for quite a while, I believe.  <i class='fa fa-calendar' style='font-size:19px'></i> Sep 24 
 
 - My group has officially relocated to the Earlham Institute. We are going to develop an ambitious AI for biology programme. There are multiple positions opening in the next couple of years. Please feel free to contact me about potential opportunities. <i class='fa fa-calendar' style='font-size:19px'></i> Sep 1 
