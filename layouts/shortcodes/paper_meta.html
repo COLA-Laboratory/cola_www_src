@@ -382,7 +382,7 @@
   {{- with index $openalex "biblio" -}}
     {{- $firstPage := or (index . "first_page") "" -}}
     {{- $lastPage := or (index . "last_page") "" -}}
-    {{- if and $firstPage $lastPage -}}
+    {{- if and $firstPage $lastPage (ne $firstPage $lastPage) -}}
       {{- $bibPages = printf "%v--%v" $firstPage $lastPage -}}
     {{- else if $firstPage -}}
       {{- $bibPages = printf "%v" $firstPage -}}
@@ -428,7 +428,7 @@
   {{- $bibtex = delimit $bibLines "\n" -}}
 {{- end -}}
 
-{{- if and (eq $bibtex "bibtex unavailable") $bibFile -}}
+{{- if and $bibFile (or (eq $bibtex "bibtex unavailable") (eq (.Get "prefer_bib_file") "true")) -}}
   {{- $bibtex = $bibFile | readFile -}}
 {{- end -}}
 {{- $bibAvailable = ne (trim $bibtex " \n\r\t") "bibtex unavailable" -}}

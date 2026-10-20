@@ -85,6 +85,19 @@ bash deploy.sh
 To deploy your changes. Both repositories need working GitHub push authentication.
 The script checks push access before building or creating commits.
 
+Running `hugo` before deploying is supported. If `public` needs to switch to
+`main` or fast-forward to newer remote commits, the script first saves its local
+changes, including untracked files, in a named Git stash. It then synchronizes
+the publishing branch and rebuilds the site from the source files. The backup is
+kept in the `public` repository and its commit ID is printed; it is not applied
+automatically because that can recreate conflicts with generated files. Inspect
+backups with `git -C public stash list`. Keep website edits in the source files,
+not directly in `public`. Diverged publishing branches stop deployment for manual
+review; the script never force-pushes.
+
+Deployment regression tests use temporary local Git repositories without GitHub
+access: `python3 -B -m unittest discover -s tests -p 'test_deploy.py' -v`.
+
 When using HTTPS, enter your GitHub username at the username prompt and a
 personal access token at the password prompt. GitHub account passwords are not
 accepted for Git operations. A fine-grained token must grant **Contents: Read
@@ -125,8 +138,6 @@ The link between `cola_www_src` and `COLA-Laboratory.github.io` is essential to 
     - In your command line, run `cat .gitmodules`. 
     - In your command line, run `git submodule status`. You should see non-empty outputs for these two commands. Alternatively, you could manually check the `gitmodules` and `git/config` file to see information about the submodules.
     - You should also be able to see, in the GitHub page, the `public` folder is linked to the `COLA-Laboratory.github.io` repository now with special icon.
-
-
 
 
 

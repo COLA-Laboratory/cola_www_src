@@ -161,6 +161,26 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+  - id: ijcai-2027
+    title: IJCAI 2027
+    subjects: [AI]
+    website: https://2027.ijcai.org/
+    schedule:
+      - location: Kyoto, Japan
+        dates: Aug 7-13, 2027
+      - location: Hengqin, China (satellite)
+        dates: Aug 15-17, 2027
+    deadlines:
+      - label: Abstract
+        date: 2027-01-04
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Full paper
+        date: 2027-01-11
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: aamas-2027
     title: AAMAS 2027
     subjects: [AI]
@@ -399,6 +419,24 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+  - id: cvpr-2027
+    title: CVPR 2027
+    subjects: [CV]
+    website: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
+    schedule:
+      - location: Seattle, Washington, USA
+        dates: Jun 20-25, 2027
+    deadlines:
+      - label: Paper reg.
+        date: 2026-11-10
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Full paper
+        date: 2026-11-16
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: iccv-2023
     title: ICCV 2023
     subjects: [CV]
@@ -506,6 +544,19 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+  - id: wsdm-2027
+    title: WSDM 2027
+    subjects: [DM]
+    website: https://www.wsdm-conference.org/2027/cfsp.html
+    schedule:
+      - location: Hong Kong, China
+        dates: Feb 15-19, 2027
+    deadlines:
+      - label: Short paper
+        date: 2026-11-17
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: sigir-2027
     title: SIGIR 2027
     subjects: [DM]
@@ -585,6 +636,21 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+  - id: acl-2027
+    title: ACL 2027
+    subjects: [NLP]
+    website: https://2027.aclweb.org/calls/main/
+    schedule:
+      - location: Kyoto, Japan
+        dates: Aug 17-22, 2027
+    deadlines:
+      - label: ARR submit
+        date: 2027-01-04
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Commitment
+        date: TBD
   - id: eacl-2026
     title: EACL 2026
     subjects: [NLP]
@@ -755,13 +821,14 @@ conferences:
   - id: fse-2027
     title: FSE 2027
     subjects: [SE]
-    website: https://conf.researchr.org/home/fse-2027
+    website: https://conf.researchr.org/track/fse-2027/fse-2027-papers
     schedule:
       - location: Shenzhen, China
         dates: Jul 12-16, 2027
     deadlines:
       - label: Full paper
-        date: 2026-10-02
+        # CFP announcement extends the deadline by one day after a HotCRP outage.
+        date: 2026-10-03
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
@@ -1002,6 +1069,19 @@ conferences:
         date: 2026-01-19
       - label: Full paper
         date: 2026-01-26
+  - id: gecco-2027
+    title: GECCO 2027
+    subjects: [EC]
+    website: https://gecco-2027.sigevo.org/HomePage
+    schedule:
+      - location: Krakow, Poland
+        dates: Jul 12-16, 2027
+    # As of 2026-10-19, the dates page still contains the 2026 submission dates.
+    deadlines:
+      - label: Abstract
+        date: TBD
+      - label: Full paper
+        date: TBD
   - id: emo-2027
     title: EMO 2027
     subjects: [EC]
@@ -1011,7 +1091,8 @@ conferences:
         dates: Apr 5-8, 2027
     deadlines:
       - label: Full paper
-        date: 2026-09-28
+        # Extended deadline confirmed on the official CFP on 2026-10-19.
+        date: 2026-10-12
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
@@ -1071,6 +1152,8 @@ conferences:
     deadlines:
       - label: Full paper
         date: 2027-02-28
+      - label: Short paper
+        date: 2027-03-15
   - id: smc-2023
     title: SMC 2023
     subjects: [EC]

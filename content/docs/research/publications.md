@@ -223,32 +223,6 @@ Science China Information Sciences (SCIS)<br>
   show_citation="true"
 >}}
 
-- CPR: Chained Perceptual Refinement for Coarse-to-Fine Medical Image Classification<br>
-Siyuan Lu, Hanruo Zhu, Ziquan Zhu, Gaojie Jin, Zeyu Fu, Lu Yin, **<ins>Ke Li</ins>**, Lu Liu, Tianjin Huang<br>
-Proc. of the 29th International Conference on Medical Image Computing and Computer Assisted Intervention [(MICCAI'26)](https://conferences.miccai.org/2026/en/default.asp)<br>
-{{< paper_meta
-  slug="cpr-chained-perceptual-refinement-for-coarse-to-fine-medical-image-classification"
-  bib_file="/content/bib/LuZZJFYLLH26.bib"
-  show_abs="true"
-  show_pdf="true"
-  show_bib="true"
-  citation_count="0"
-  show_citation="true"
->}}
-
-- Few-shot Constrained Bayesian Optimization for Dynamic Constrained Problem<br>
-Peili Mao{{< student_mark >}}, **<ins>Ke Li</ins>**<br>
-Proc. of the 19th International Conference on Parallel Problem Solving From Nature [(PPSN'26)](https://ppsn2026.disi.unitn.it/)<br>
-{{< paper_meta
-  slug="few-shot-constrained-bo"
-  bib_file="/content/bib/MaoL26.bib"
-  show_pdf="true"
-  show_abs="true"
-  show_bib="true"
-  metric="&asymp; 31%"
-  show_citation="false"
->}}
-
 - Meta Representation-based Personalized Federated Continual Learning in Edge Computing Systems<br>
 Siwei Zheng, Jia Hu, Geyong Min, **<ins>Ke Li</ins>**<br>
 IEEE Trans. Computational Social Systems (TCSS)<br>
@@ -279,6 +253,24 @@ Accident Analysis & Prevention (AAP), 235: 108634, 2026<br>
   doi_url="https://www.sciencedirect.com/science/article/pii/S0001457526002435?dgcid=coauthor"
   source_icon="ai ai-elsevier ai-lg"
   bib_key="LiWSLWZXWLL26"
+>}}
+
+- Bayesian Matrix Factorization for Electricity Load Imputation<br>
+Peili Mao{{< student_mark >}}, Xinqi Li, **<ins>Ke Li</ins>**<br>
+Applied Sciences, 16(14): 7347, 2026<br>
+{{< paper_meta
+  slug="bayesian-matrix-factorization-for-electricity-load-imputation"
+  doi="10.3390/app16147347"
+  doi_url="https://www.mdpi.com/2076-3417/16/14/7347"
+  abstract_file="/content/docs/research/abstract/abstract_MaoLL26.txt"
+  pdf="https://www.mdpi.com/2076-3417/16/14/7347/pdf"
+  bib_file="/content/bib/MaoLL26.bib"
+  bib_key="MaoLL26"
+  bib_type="article"
+  show_abs="true"
+  show_pdf="true"
+  show_bib="true"
+  show_citation="true"
 >}}
 
 - A Survey of Multi-objective Evolutionary Algorithm Based on Decomposition: Past and Future<br>
@@ -367,6 +359,44 @@ International Journal of Electrical Power and Energy Systems (IJEPES), 177: 1117
 >}}
 
 ### <i class='fas fa-cubes' style='font-size:18px'></i> Conference
+
+- CPR: Chained Perceptual Refinement for Coarse-to-Fine Medical Image Classification<br>
+Si-Yuan Lu, Hanruo Zhu, Ziquan Zhu, Gaojie Jin, Zeyu Fu, Lu Yin, **<ins>Ke Li</ins>**, Lu Liu, Tianjin Huang<br>
+Proc. of the 29th International Conference on Medical Image Computing and Computer Assisted Intervention [(MICCAI'26)](https://conferences.miccai.org/2026/en/default.asp), Springer LNCS, volume 16886, pp. 196--207<br>
+{{< paper_meta
+  slug="cpr-chained-perceptual-refinement-for-coarse-to-fine-medical-image-classification"
+  doi="10.1007/978-3-032-38098-2_19"
+  doi_url="https://link.springer.com/chapter/10.1007/978-3-032-38098-2_19"
+  source_icon="ai ai-springer ai-lg"
+  abstract_file="/content/docs/research/abstract/abstract_LuZZJFYLLH26.txt"
+  pdf="https://papers.miccai.org/miccai-2026/paper/3366_paper.pdf"
+  code="https://github.com/SiyuanLuLSY/CPR-Chained-Perceptual-Refinement"
+  bib_file="/content/bib/LuZZJFYLLH26.bib"
+  prefer_bib_file="true"
+  show_abs="true"
+  show_pdf="true"
+  show_bib="true"
+  show_citation="true"
+>}}
+
+- Few-Shot Constrained Bayesian Optimization for Dynamic Constrained Problem<br>
+Peili Mao{{< student_mark >}}, **<ins>Ke Li</ins>**<br>
+Proc. of the 19th International Conference on Parallel Problem Solving from Nature [(PPSN'26)](https://ppsn2026.disi.unitn.it/), Springer LNCS, volume 16987, pp. 181--197, Trento, Italy, August 29--September 2, 2026<br>
+{{< paper_meta
+  slug="few-shot-constrained-bo"
+  doi="10.1007/978-3-032-36226-1_12"
+  doi_url="https://link.springer.com/chapter/10.1007/978-3-032-36226-1_12"
+  source_icon="ai ai-springer ai-lg"
+  abstract_file="/content/docs/research/abstract/abstract_MaoL26.txt"
+  pdf="https://link.springer.com/content/pdf/10.1007/978-3-032-36226-1_12.pdf"
+  bib_file="/content/bib/MaoL26.bib"
+  prefer_bib_file="true"
+  show_pdf="true"
+  show_abs="true"
+  show_bib="true"
+  metric="&asymp; 31%"
+  show_citation="true"
+>}}
 
 - Position: Genomic Model Research Must Move Beyond Anecdotal Evaluation of Interpretability Methods<br>
 Shasha Zhou{{< student_mark >}}, Mingyu Huang{{< student_mark >}}, **<ins>Ke Li</ins>**<br>

@@ -28,6 +28,12 @@ I plan to redesign our lab's scientific story. However, it has been much slower 
 
 {{< tabs "uniqueid" >}}
 
+{{< tab "Oct" >}}
+
+- We have secured [BBSRC/UKRI funding](/docs/research/grants/) to develop robust biological foundation models and FAIR data resources for engineering biology. The project will connect AI-driven biological design with experimental validation at the Earlham Institute. <i class='fa fa-calendar' style='font-size:19px'></i> Oct 14
+
+{{< /tab >}}
+
 {{< tab "Sep" >}}
 
 - Delighted to share that we have been awarded 700,000 GPU hours on Isambard-AI through the UKRI AI Research Resource (AIRR) AI Open Access programme. 😀  Fewer than 10% applications were successful in this round. We will develop and test scaling laws that capture how evolutionary diversity and experimental measurements affect RNA foundation model performance, supporting research on crop resilience. Many thanks to my COLALab team and collaborators at the Earlham Institute, John Innes Centre and University of Exeter, and to UKRI AIRR and Isambard-AI for their support. <i class='fa fa-calendar' style='font-size:19px'></i> Sep 30 

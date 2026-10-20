@@ -3,6 +3,23 @@
 
 active:
   -
+    title: "Building BioAI Capability: Robust Foundation Models and FAIR Data for Engineering Biology"
+    funder_html: "BBSRC/UKRI"
+    logo_src: "/media/bbsrc_logo.png"
+    logo_alt: "BBSRC logo"
+    detail_rows:
+      -
+        items:
+          -
+            icon: "street-view"
+            html: "Co-I"
+          -
+            icon: "money"
+            html: "&pound;816,719"
+          -
+            icon: "calendar-o"
+            html: "2026&ndash;2027"
+  -
     title: "PHASE: Physics-Informed AI for Sensors and Enzymes"
     funder_html: "UKRI Turing AI Pioneer Interdisciplinary Fellowship"
     logo_src: "/media/ukri_logo.jpeg"
