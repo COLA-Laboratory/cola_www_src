@@ -1,0 +1,6 @@
+{{- /* Local previews must work without waiting for scholarly APIs. */ -}}
+{{- $enabled := not hugo.IsServer -}}
+{{- if isset site.Params "publicationremotefetch" -}}
+  {{- $enabled = eq (printf "%v" site.Params.publicationremotefetch) "true" -}}
+{{- end -}}
+{{- return $enabled -}}

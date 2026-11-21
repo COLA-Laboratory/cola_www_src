@@ -202,7 +202,7 @@ conferences:
   - id: icaps-2027
     title: ICAPS 2027
     subjects: [AI]
-    website: https://icaps27.icaps-conference.org/
+    website: https://icaps27.icaps-conference.org/calls/cfp/
     schedule:
       - location: Columbia, South Carolina, USA
         dates: Jun 27-Jul 2, 2027
@@ -245,6 +245,24 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+  - id: icml-2027
+    title: ICML 2027
+    subjects: [ML]
+    website: https://icml.cc/Conferences/2027/CallForPapers
+    schedule:
+      - location: Rio de Janeiro, Brazil
+        dates: Jul 31-Aug 6, 2027
+    deadlines:
+      - label: Abstract
+        date: 2027-01-14
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Full paper
+        date: 2027-01-22
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: automl-2024
     title: AutoML 2024
     subjects: [ML]
@@ -279,6 +297,21 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+  - id: ecmlpkdd-2027
+    title: ECML/PKDD 2027
+    subjects: [ML]
+    website: https://ecmlpkdd.org/2027/submissions-journal-track/
+    schedule:
+      - location: Eindhoven, Netherlands
+        dates: Aug 30-Sep 3, 2027
+    deadlines:
+      - label: Journal track (while capacity lasts)
+        date: 2027-01-31
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Research track
+        date: TBD
   - id: uai-2024
     title: UAI 2024
     subjects: [ML]
@@ -437,6 +470,11 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+      - label: Supplementary materials
+        date: 2026-11-23
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: iccv-2023
     title: ICCV 2023
     subjects: [CV]
@@ -444,6 +482,16 @@ conferences:
     deadlines:
       - label: Paper
         date: 2023-03-08
+  - id: iccv-2027
+    title: ICCV 2027
+    subjects: [CV]
+    website: https://iccv.thecvf.com/Conferences/2027/Dates
+    schedule:
+      - location: Hong Kong, China
+        dates: Oct 3-7, 2027
+    deadlines:
+      - label: Full paper
+        date: TBD
   - id: eccv-2022
     title: ECCV 2022
     subjects: [CV]
@@ -524,17 +572,17 @@ conferences:
         utc_offset: "-12:00"
       - label: Round 2 abstract
         date: TBD
-      - label: Round 2 paper
+      - label: Round 2 paper (Feb 2027)
         date: TBD
   - id: the-web-conf-2027
     title: The Web Conference 2027
     subjects: [DM]
-    website: https://www2027.thewebconf.org/research-track-papers/
+    website: https://www2027.thewebconf.org/important-dates/
     schedule:
       - location: Dublin, Ireland
         dates: May 10-14, 2027
     deadlines:
-      - label: Abstract
+      - label: Full paper abstract
         date: 2026-10-18
         time_label: 11:59PM AOE
         time_24: "23:59"
@@ -544,31 +592,87 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+      - label: Short paper abstract
+        date: 2026-11-09
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Short paper
+        date: 2026-11-16
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Resource paper
+        date: 2026-12-17
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: wsdm-2027
     title: WSDM 2027
     subjects: [DM]
-    website: https://www.wsdm-conference.org/2027/cfsp.html
+    website: https://www.wsdm-conference.org/2027/
     schedule:
       - location: Hong Kong, China
         dates: Feb 15-19, 2027
     deadlines:
+      - label: Full paper abstract
+        date: 2026-08-17
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Full paper
+        date: 2026-08-24
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
       - label: Short paper
         date: 2026-11-17
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: WSDM Day extended abstract
+        date: 2026-11-30
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
   - id: sigir-2027
     title: SIGIR 2027
     subjects: [DM]
-    website: https://sigir2027.org/
+    website: https://sigir2027.org/pages/submit-tracks.html
     schedule:
       - location: San Jose, California, USA
-        dates: Jul 18-24, 2027
+        dates: Jul 19-24, 2027
     deadlines:
-      - label: Abstract
+      - label: Full paper abstract
         date: 2027-01-14
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
       - label: Full paper
         date: 2027-01-21
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Perspectives abstract
+        date: 2027-01-28
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Perspectives paper
+        date: 2027-02-04
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Resource / reproducibility / demo abstract
+        date: 2027-02-04
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Resource / reproducibility / demo paper
+        date: 2027-02-11
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: icdm-2023
     title: ICDM 2023
     subjects: [DM]
@@ -586,6 +690,19 @@ conferences:
     deadlines:
       - label: Full paper
         date: 2026-06-06
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+  - id: icdm-2027
+    title: ICDM 2027
+    subjects: [DM]
+    website: https://icdm2027.org/dates/
+    schedule:
+      - location: Brisbane, Australia
+        dates: Nov 15-18, 2027 (tentative)
+    deadlines:
+      - label: Full paper (tentative)
+        date: 2027-06-06
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
@@ -702,6 +819,11 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+      - label: System demo paper
+        date: 2026-12-04
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
       - label: Commitment
         date: 2026-12-23
         time_label: 11:59PM AOE
@@ -724,6 +846,11 @@ conferences:
     deadlines:
       - label: ARR submit
         date: 2026-10-12
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: System demo paper
+        date: 2026-12-18
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
@@ -854,6 +981,17 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+  - id: ase-2027
+    title: ASE 2027
+    subjects: [SE]
+    website: https://conf.researchr.org/track/ase-2027/ase-2027-research-track
+    schedule:
+      - location: El Paso, Texas, USA
+        dates: Oct 24-28, 2027
+    note: The organizers list the preliminary research-track deadline in AoE (UTC-12).
+    deadlines:
+      - label: Full paper (preliminary)
+        date: 2027-03-10
   - id: icse-2025
     title: ICSE 2025
     subjects: [SE]
@@ -911,6 +1049,24 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+  - id: icse-2028
+    title: ICSE 2028
+    subjects: [SE]
+    website: https://conf.researchr.org/track/icse-2028/icse-2028-papers
+    schedule:
+      - location: Waikoloa, Hawaii, USA
+        dates: Apr 29-May 7, 2028
+    deadlines:
+      - label: Abstract (mandatory)
+        date: 2027-06-24
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Full paper
+        date: 2027-07-01
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: icsme-2023
     title: ICSME 2023
     subjects: [SE]
@@ -926,8 +1082,13 @@ conferences:
       - location: Toronto, Canada
         dates: Sep 7-11, 2027
     deadlines:
+      - label: Abstract
+        date: 2027-02-19
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
       - label: Full paper
-        date: 2027-03-05
+        date: 2027-02-26
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
@@ -945,6 +1106,7 @@ conferences:
     schedule:
       - location: Dublin, Ireland
         dates: Apr 25-26, 2027
+    note: All submission dates are in AoE (UTC-12).
     deadlines:
       - label: Abstract
         date: 2026-10-29
@@ -956,6 +1118,12 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+      - label: Early Research Achievements paper
+        date: 2026-11-26
+      - label: Replications and Negative Results abstract
+        date: 2026-12-11
+      - label: Replications and Negative Results paper
+        date: 2026-12-18
   - id: esem-2023
     title: ESEM 2023
     subjects: [SE]
@@ -970,6 +1138,19 @@ conferences:
     deadlines:
       - label: Paper
         date: 2023-05-22
+  - id: issre-2027
+    title: ISSRE 2027
+    subjects: [SE]
+    website: https://conf.researchr.org/track/issre-2027/issre-2027-papers
+    schedule:
+      - location: Taipa, Macao, China
+        dates: Oct 19-22, 2027
+    note: Research-track submission dates are in AoE (UTC-12).
+    deadlines:
+      - label: Abstract
+        date: 2027-04-09
+      - label: Full paper
+        date: 2027-04-16
   - id: saner-2023
     title: SANER 2023
     subjects: [SE]
@@ -1072,16 +1253,17 @@ conferences:
   - id: gecco-2027
     title: GECCO 2027
     subjects: [EC]
-    website: https://gecco-2027.sigevo.org/HomePage
+    website: https://gecco-2027.sigevo.org/Call+for+Papers
     schedule:
       - location: Krakow, Poland
         dates: Jul 12-16, 2027
-    # As of 2026-10-19, the dates page still contains the 2026 submission dates.
     deadlines:
-      - label: Abstract
-        date: TBD
+      - label: Abstract (full papers)
+        date: 2027-01-18
       - label: Full paper
-        date: TBD
+        date: 2027-01-25
+      - label: Poster-only paper
+        date: 2027-01-25
   - id: emo-2027
     title: EMO 2027
     subjects: [EC]
@@ -1154,6 +1336,10 @@ conferences:
         date: 2027-02-28
       - label: Short paper
         date: 2027-03-15
+        # https://ieeecec.org/2027/call-for-short-papers
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: smc-2023
     title: SMC 2023
     subjects: [EC]
@@ -1171,6 +1357,19 @@ conferences:
     deadlines:
       - label: Full paper
         date: 2026-03-22
+  - id: smc-2027
+    title: SMC 2027
+    subjects: [EC]
+    website: https://ieee-smc2027.org/submissions
+    schedule:
+      - location: Ho Chi Minh City, Vietnam
+        dates: Oct 6-10, 2027
+    deadlines:
+      - label: Full paper
+        date: 2027-04-08
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: foga-2022
     title: FOGA 2022
     subjects: [EC]
@@ -1178,6 +1377,19 @@ conferences:
     deadlines:
       - label: Paper
         date: 2022-05-07
+  - id: foga-2027
+    title: FOGA 2027
+    subjects: [EC]
+    website: https://foga2027.dei.uc.pt/
+    schedule:
+      - location: Coimbra, Portugal
+        dates: Sep 1-3, 2027
+    deadlines:
+      - label: Paper
+        date: 2027-05-03
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: ssci-2023
     title: SSCI 2023
     subjects: [EC]
@@ -1185,3 +1397,15 @@ conferences:
     deadlines:
       - label: Paper
         date: 2023-06-30
+  - id: ssci-2027
+    title: SSCI 2027
+    subjects: [EC]
+    website: https://attend.ieee.org/ssci-2027/
+    schedule:
+      - location: Gold Coast, Australia
+        dates: Feb 14-17, 2027
+    deadlines:
+      - label: Full and short papers
+        date: 2026-09-10
+      - label: Late-breaking papers and poster-only abstracts
+        date: 2026-11-01

@@ -55,6 +55,8 @@
 {{- $slug := trim (replaceRE "-+" "-" (replaceRE "[^a-z0-9]+" "-" (lower $slugSource))) "-" -}}
 {{- $abstractID := printf "abstract-%s" $slug -}}
 {{- $bibID := printf "bib-%s" $slug -}}
+{{- $fetchRemote := partial "publications/remote-enabled.html" . -}}
+{{- $preview := partial "publications/preview-metadata.html" (dict "slug" $slug) -}}
 {{- $openalex := dict -}}
 {{- $csl := dict -}}
 {{- $crossref := dict -}}
@@ -63,9 +65,9 @@
 {{- $abstractAvailable := false -}}
 {{- $bibAvailable := false -}}
 
-{{- if $lookupTitle -}}
+{{- if and $fetchRemote $lookupTitle -}}
   {{- $crossrefURL := printf "https://api.crossref.org/works?rows=10&query.title=%s" ($lookupTitle | urlquery) -}}
-  {{- with try (resources.GetRemote $crossrefURL) -}}
+  {{- with try (resources.GetRemote $crossrefURL (dict "timeout" "10s")) -}}
     {{- with .Value -}}
       {{- $crossrefResponse := . | transform.Unmarshal -}}
       {{- with index (index $crossrefResponse "message") "items" -}}
@@ -96,9 +98,9 @@
   {{- end -}}
 {{- end -}}
 {{- $lookupDoiURL := or (.Get "metadata_doi_url") $displayDoiURL (cond (ne $lookupDoi "") (printf "https://doi.org/%s" $lookupDoi) "") -}}
-{{- $showCitation := and (ne (.Get "show_citation") "false") (or (ne $lookupDoi "") (ne $citationCount "")) -}}
+{{- $showCitation := and (ne (.Get "show_citation") "false") (or (eq (.Get "show_citation") "true") (ne $lookupDoi "") (ne $citationCount "")) -}}
 
-{{- if $lookupDoi -}}
+{{- if and $fetchRemote $lookupDoi -}}
   {{- $openalexURL := printf "https://api.openalex.org/works/https://doi.org/%s" $lookupDoi -}}
   {{- /* Refresh citation data on the first build of each day. */ -}}
   {{- $openalexOptions := dict "key" (print $openalexURL (now.Format "2006-01-02")) "timeout" "20s" -}}
@@ -123,14 +125,14 @@
     {{- $abstractText = delimit ($scratch.Get "tokens") " " -}}
   {{- end -}}
 
-  {{- with try (resources.GetRemote (printf "https://doi.org/%s" $lookupDoi) (dict "headers" (dict "Accept" "application/vnd.citationstyles.csl+json"))) -}}
+  {{- with try (resources.GetRemote (printf "https://doi.org/%s" $lookupDoi) (dict "headers" (dict "Accept" "application/vnd.citationstyles.csl+json") "timeout" "10s")) -}}
     {{- with .Value -}}
       {{- $csl = .Content | transform.Unmarshal -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
 
-{{- if and (eq (len $openalex) 0) $lookupTitle -}}
+{{- if and $fetchRemote (eq (len $openalex) 0) $lookupTitle -}}
   {{- $openalexSearchURL := printf "https://api.openalex.org/works?per-page=10&search=%s" ($lookupTitle | urlquery) -}}
   {{- $openalexOptions := dict "key" (print $openalexSearchURL (now.Format "2006-01-02")) "timeout" "20s" -}}
   {{- with try (resources.GetRemote $openalexSearchURL $openalexOptions) -}}
@@ -178,6 +180,11 @@
 {{- end -}}
 {{- if $abstractFile -}}
   {{- $abstractText = $abstractFile | readFile -}}
+{{- end -}}
+{{- if eq $abstractText "abstract unavailable" -}}
+  {{- with $preview.abstract -}}
+    {{- $abstractText = . -}}
+  {{- end -}}
 {{- end -}}
 {{- $abstractAvailable = ne (trim $abstractText " \n\r\t") "abstract unavailable" -}}
 
@@ -431,7 +438,15 @@
 {{- if and $bibFile (or (eq $bibtex "bibtex unavailable") (eq (.Get "prefer_bib_file") "true")) -}}
   {{- $bibtex = $bibFile | readFile -}}
 {{- end -}}
+{{- if eq $bibtex "bibtex unavailable" -}}
+  {{- with $preview.bibtex -}}
+    {{- $bibtex = . -}}
+  {{- end -}}
+{{- end -}}
 {{- $bibAvailable = ne (trim $bibtex " \n\r\t") "bibtex unavailable" -}}
+{{- if and (eq $citationCount "") (not (isset $openalex "cited_by_count")) (isset $preview "cited_by_count") -}}
+  {{- $citationCount = printf "%v" $preview.cited_by_count -}}
+{{- end -}}
 
 {{- $controls := slice -}}
 {{- if $abstractAvailable -}}

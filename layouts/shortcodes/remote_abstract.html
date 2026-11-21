@@ -4,29 +4,30 @@
 {{- if or (not $doi) (not $id) -}}
 abstract unavailable
 {{- else -}}
-  {{- $url := printf "https://api.openalex.org/works/https://doi.org/%s" $doi -}}
-  {{- with try (resources.GetRemote $url) -}}
-    {{- with .Err -}}
-abstract unavailable
-    {{- else with .Value -}}
-      {{- $work := . | transform.Unmarshal -}}
-      {{- $index := $work.abstract_inverted_index -}}
-      {{- if $index -}}
-        {{- $.Scratch.Set "abstract_tokens" (slice) -}}
-        {{- $positions := slice -}}
-        {{- range $token, $tokenPositions := $index -}}
-          {{- range $tokenPositions -}}
-            {{- $positions = $positions | append (dict "pos" . "token" $token) -}}
+  {{- $preview := partial "publications/preview-metadata.html" (dict "doi" $doi) -}}
+  {{- $abstract := $preview.abstract | default "abstract unavailable" -}}
+  {{- if partial "publications/remote-enabled.html" . -}}
+    {{- $url := printf "https://api.openalex.org/works/https://doi.org/%s" $doi -}}
+    {{- with try (resources.GetRemote $url (dict "timeout" "10s")) -}}
+      {{- with .Value -}}
+        {{- $work := . | transform.Unmarshal -}}
+        {{- $index := $work.abstract_inverted_index -}}
+        {{- if $index -}}
+          {{- $.Scratch.Set "abstract_tokens" (slice) -}}
+          {{- $positions := slice -}}
+          {{- range $token, $tokenPositions := $index -}}
+            {{- range $tokenPositions -}}
+              {{- $positions = $positions | append (dict "pos" . "token" $token) -}}
+            {{- end -}}
           {{- end -}}
+          {{- range sort $positions "pos" -}}
+            {{- $.Scratch.Add "abstract_tokens" (slice .token) -}}
+          {{- end -}}
+          {{- $abstract = delimit ($.Scratch.Get "abstract_tokens") " " -}}
         {{- end -}}
-        {{- range sort $positions "pos" -}}
-          {{- $.Scratch.Add "abstract_tokens" (slice .token) -}}
-        {{- end -}}
-{{ delimit ($.Scratch.Get "abstract_tokens") " " }}
-      {{- else -}}
-abstract unavailable
       {{- end -}}
     {{- end -}}
   {{- end -}}
+{{ $abstract }}
 {{- end -}}
 </pre>

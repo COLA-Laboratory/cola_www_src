@@ -155,6 +155,17 @@ Joseph Billingsley{{< student_mark >}}, **<ins>Ke Li</ins>**, Geyong Min, Nektar
 
 ### <i class='fas fa-broadcast-tower' style='font-size:18px'></i> In press
 
+- Batch Multi-fidelity Bayesian Optimization via Nonlinear Autoregressive Gaussian Process<br>
+Fan Li{{< student_mark >}}, Shuang Li{{< student_mark >}}, Ziyuan Zhou, Yikun He, Jue Jiang, **<ins>Ke Li</ins>**<br>
+IEEE Trans. Evolutionary Computation (TEVC)<br>
+{{< paper_meta
+  slug="batch-multi-fidelity-bayesian-optimization-via-nonlinear-autoregressive-gaussian-process"
+  abstract_file="/content/docs/research/abstract/abstract_LiLZHJL26.txt"
+  bib_file="/content/bib/LiLZHJL26.bib"
+  show_abs="true"
+  show_bib="true"
+>}}
+
 - TANGO: RNA Topology and Geometry Co-Design<br>
 Tianmeng Hu{{< student_mark >}}, Biao Luo, **<ins>Ke Li</ins>**<br>
 Proc. of the 40th Annual Conference on Neural Information Processing Systems [(NeurIPS'26)](https://neurips.cc/)<br>
@@ -202,11 +213,11 @@ Siwei Zheng, Jialin Tian, Jia Hu, Geyong Min, **<ins>Ke Li</ins>**, Kapal Dev<br
 IEEE Trans. Network Science and Engineering (TNSE)<br>
 {{< paper_meta
   slug="adaptive-federated-class-incremental-learning-for-privacy-preserving-edge-intelligence"
+  doi="10.1109/TNSE.2026.3752413"
   bib_file="/content/bib/ZhengTHMLD26.bib"
   show_abs="true"
   show_pdf="true"
   show_bib="true"
-  citation_count="0"
   show_citation="true"
 >}}
 
@@ -219,7 +230,6 @@ Science China Information Sciences (SCIS)<br>
   show_abs="true"
   show_pdf="true"
   show_bib="true"
-  citation_count="0"
   show_citation="true"
 >}}
 

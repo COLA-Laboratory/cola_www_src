@@ -1,0 +1,9 @@
+{{- $snapshot := hugo.Data.publication_preview | default dict -}}
+{{- $papers := $snapshot.papers | default dict -}}
+{{- $key := .slug | default "" -}}
+{{- if not $key -}}
+  {{- with .doi -}}
+    {{- $key = index ($snapshot.dois | default dict) (lower .) | default "" -}}
+  {{- end -}}
+{{- end -}}
+{{- return (index $papers $key | default dict) -}}

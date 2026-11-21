@@ -50,6 +50,27 @@ It would start a local server which would automatically update the website when 
 
 This is just like the LaTeX workflow, where you could view your .tex source files and the compiled PDF file side by side. Both of them work greatly with Visual Studio Code.
 
+Local previews (`hugo server`, including `-D`) use
+`data/publication_preview.json` for publication citations, abstracts, and BibTeX.
+They do not wait for OpenAlex, Crossref, or DOI metadata requests. Normal
+production builds (`hugo` and `./deploy.sh`) still fetch remote metadata and
+refresh OpenAlex data on the first build of each day. Saved metadata is also
+used as a fallback when remote data is unavailable.
+
+After a successful production build, refresh the preview snapshot with:
+
+```bash
+python3 scripts/update_publication_preview.py
+```
+
+To explicitly enable remote requests in a preview, use
+`HUGO_PARAMS_PUBLICATIONREMOTEFETCH=true hugo server -D`. To build offline, use
+`HUGO_PARAMS_PUBLICATIONREMOTEFETCH=false hugo`.
+
+If the project lives in iCloud Drive (including a synced Documents folder),
+use Finder's **Keep Downloaded** option on the project folder before building.
+Cloud-only files can block Hugo and Git while macOS downloads their contents.
+
 ## 3. Deploy the Website
 
 After you have made all your desired changes on local machine, you could then deploy the new website to make it available online. However, since two linked repostories are involed in this project, you should commit & push the changes in **a specific order**. There are two ways to do this:
