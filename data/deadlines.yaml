@@ -199,6 +199,29 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+      # https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-aaai-fast-track/
+      - label: AAAI fast track (eligible rejected papers)
+        date: 2026-12-11
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-demonstrations/
+      - label: Demonstrations
+        date: 2026-12-27
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-victor-doctoral-consortium/
+      - label: Doctoral consortium abstract
+        date: 2026-12-31
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Doctoral consortium submission
+        date: 2027-01-08
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: icaps-2027
     title: ICAPS 2027
     subjects: [AI]
@@ -304,8 +327,9 @@ conferences:
     schedule:
       - location: Eindhoven, Netherlands
         dates: Aug 30-Sep 3, 2027
+    note: Journal-track submissions remain open only while capacity lasts.
     deadlines:
-      - label: Journal track (while capacity lasts)
+      - label: Journal track
         date: 2027-01-31
         time_label: 11:59PM AOE
         time_24: "23:59"
@@ -403,6 +427,11 @@ conferences:
         date: 2026-10-06
         time_label: 11:59PM AOE
         time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://virtual.aistats.org/Conferences/2027/CallForJournalTrack
+      - label: Journal-to-conference (eligible journal papers)
+        date: 2027-01-18
+        time_label: AOE
         utc_offset: "-12:00"
   - id: neurips-2026
     title: NeurIPS 2026
@@ -607,6 +636,16 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+      - label: Workshop paper
+        date: 2027-01-04
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: PhD symposium paper
+        date: 2027-01-06
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: wsdm-2027
     title: WSDM 2027
     subjects: [DM]
@@ -653,12 +692,32 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+      - label: Industry paper abstract
+        date: 2027-01-14
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Industry paper
+        date: 2027-01-21
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
       - label: Perspectives abstract
         date: 2027-01-28
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
       - label: Perspectives paper
+        date: 2027-02-04
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Short paper abstract
+        date: 2027-01-30
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Short paper
         date: 2027-02-04
         time_label: 11:59PM AOE
         time_24: "23:59"
@@ -670,6 +729,11 @@ conferences:
         utc_offset: "-12:00"
       - label: Resource / reproducibility / demo paper
         date: 2027-02-11
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Doctoral colloquium paper
+        date: 2027-02-25
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
@@ -706,6 +770,11 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+      - label: Workshop / demo paper (tentative)
+        date: 2027-08-20
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: sdm-2023
     title: SDM 2023
     subjects: [DM]
@@ -732,6 +801,15 @@ conferences:
         date: 2026-05-16
       - label: Full paper
         date: 2026-05-23
+
+  - id: cikm-2027
+    title: CIKM 2027
+    subjects: [DM]
+    website: https://cikmconference.org/
+    location: Sydney, Australia
+    deadlines:
+      - label: Full paper
+        date: TBD
 
   - id: acl-2022
     title: ACL 2022
@@ -799,6 +877,17 @@ conferences:
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
+      # https://2027.eacl.org/calls/srw/
+      - label: Student research workshop paper
+        date: 2026-12-15
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Student research workshop ARR commitment
+        date: 2026-12-22
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
   - id: naacl-2022
     title: NAACL 2022
     subjects: [NLP]
@@ -846,6 +935,12 @@ conferences:
     deadlines:
       - label: ARR submit
         date: 2026-10-12
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://2027.coling-iccl.org/calls/industry_track/
+      - label: Industry paper (extended)
+        date: 2026-12-07
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
@@ -905,20 +1000,19 @@ conferences:
   - id: issta-2027
     title: ISSTA 2027
     subjects: [SE]
-    website: https://conf.researchr.org/home/issta-2027
+    website: https://conf.researchr.org/track/issta-2027/issta-2027-research-papers
     schedule:
       - location: Singapore
         dates: Sep 7-10, 2027
+    note: Research-track submission dates are in AoE (UTC-12); the CFP does not state a clock time.
     deadlines:
-      - label: Abstract
+      - label: Abstract (mandatory)
         date: 2027-01-08
-        time_label: 11:59PM AOE
-        time_24: "23:59"
+        time_label: AOE
         utc_offset: "-12:00"
       - label: Full paper
         date: 2027-01-11
-        time_label: 11:59PM AOE
-        time_24: "23:59"
+        time_label: AOE
         utc_offset: "-12:00"
   - id: fse-2024
     title: FSE 2024
@@ -948,14 +1042,37 @@ conferences:
   - id: fse-2027
     title: FSE 2027
     subjects: [SE]
-    website: https://conf.researchr.org/track/fse-2027/fse-2027-papers
+    website: https://conf.researchr.org/home/fse-2027
     schedule:
       - location: Shenzhen, China
         dates: Jul 12-16, 2027
+    note: All submission dates are in AoE (UTC-12); Industry and Education CFPs do not state a clock time.
     deadlines:
-      - label: Full paper
+      - label: Research full paper
         # CFP announcement extends the deadline by one day after a HotCRP outage.
         date: 2026-10-03
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers
+      - label: Industry paper
+        date: 2027-01-23
+        time_label: AOE
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/fse-2027/fse-2027-demonstrations
+      - label: Tool Demonstrations paper
+        date: 2027-01-26
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/fse-2027/fse-2027-software-engineering-education
+      - label: Software Engineering Education paper
+        date: 2027-01-29
+        time_label: AOE
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/fse-2027/fse-2027-ideas-visions-and-reflections
+      - label: Ideas, Visions and Reflections paper
+        date: 2027-02-12
         time_label: 11:59PM AOE
         time_24: "23:59"
         utc_offset: "-12:00"
@@ -988,10 +1105,16 @@ conferences:
     schedule:
       - location: El Paso, Texas, USA
         dates: Oct 24-28, 2027
-    note: The organizers list the preliminary research-track deadline in AoE (UTC-12).
+    note: Research-track submission dates are in AoE (UTC-12); the CFP does not state a clock time.
     deadlines:
-      - label: Full paper (preliminary)
+      - label: Abstract (mandatory)
+        date: 2027-03-04
+        time_label: AOE
+        utc_offset: "-12:00"
+      - label: Full paper
         date: 2027-03-10
+        time_label: AOE
+        utc_offset: "-12:00"
   - id: icse-2025
     title: ICSE 2025
     subjects: [SE]
@@ -1038,6 +1161,7 @@ conferences:
     schedule:
       - location: Dublin, Ireland
         dates: Apr 25-May 1, 2027
+    note: SEiGS lists its submission date in AoE (UTC-12); its 2027 submission requirements are still being finalized.
     deadlines:
       - label: Abstract
         date: 2026-06-23
@@ -1048,6 +1172,11 @@ conferences:
         date: 2026-06-30
         time_label: 11:59PM AOE
         time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/icse-2027/seigs-2027
+      - label: SE in the Global South paper
+        date: 2027-01-05
+        time_label: AOE
         utc_offset: "-12:00"
   - id: icse-2028
     title: ICSE 2028
@@ -1120,10 +1249,16 @@ conferences:
         utc_offset: "-12:00"
       - label: Early Research Achievements paper
         date: 2026-11-26
+        time_label: AOE
+        utc_offset: "-12:00"
       - label: Replications and Negative Results abstract
         date: 2026-12-11
+        time_label: AOE
+        utc_offset: "-12:00"
       - label: Replications and Negative Results paper
         date: 2026-12-18
+        time_label: AOE
+        utc_offset: "-12:00"
   - id: esem-2023
     title: ESEM 2023
     subjects: [SE]
@@ -1149,8 +1284,12 @@ conferences:
     deadlines:
       - label: Abstract
         date: 2027-04-09
+        time_label: AOE
+        utc_offset: "-12:00"
       - label: Full paper
         date: 2027-04-16
+        time_label: AOE
+        utc_offset: "-12:00"
   - id: saner-2023
     title: SANER 2023
     subjects: [SE]
@@ -1190,11 +1329,43 @@ conferences:
     schedule:
       - location: San Sebastian, Spain
         dates: May 17-21, 2027
+    note: All submission dates are in AoE (UTC-12); precise times are included only where stated in the track CFP.
     deadlines:
       - label: Full paper
         date: 2026-11-02
         time_label: 11:59PM AOE
         time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/icst-2027/icst-2027-education
+      - label: Education paper
+        date: 2027-01-13
+        time_label: AOE
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/icst-2027/icst-2027-nier
+      - label: New Ideas and Emerging Results paper
+        date: 2027-01-13
+        time_label: AOE
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/icst-2027/icst-2027-industry
+      - label: Industry paper
+        date: 2027-01-21
+        time_label: AOE
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/icst-2027/icst-2027-registered-reports
+      - label: Registered Reports abstract
+        date: 2027-01-28
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      - label: Registered Reports paper
+        date: 2027-02-04
+        time_label: 11:59PM AOE
+        time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://conf.researchr.org/track/icst-2027/icst-2027-testing-tools-and-data-showcase
+      - label: Testing Tools and Data Showcase paper
+        date: 2027-02-12
+        time_label: AOE
         utc_offset: "-12:00"
   - id: qrs-2022
     title: QRS 2022
@@ -1203,6 +1374,20 @@ conferences:
     deadlines:
       - label: Paper
         date: 2022-09-10
+  - id: qrs-2027
+    title: QRS 2027
+    subjects: [SE]
+    website: https://qrs27.techconf.org/
+    schedule:
+      - location: Paris, France
+        dates: Jul 20-22, 2027
+    note: The organizers have not specified a deadline timezone or clock time.
+    deadlines:
+      # https://qrs27.techconf.org/track/regular
+      - label: Regular and Short papers abstract
+        date: 2027-04-06
+      - label: Regular and Short papers
+        date: 2027-04-20
   - id: msr-2023
     title: MSR 2023
     subjects: [SE]
@@ -1213,10 +1398,11 @@ conferences:
   - id: msr-2027
     title: MSR 2027
     subjects: [SE]
-    website: https://conf.researchr.org/track/msr-2027/msr-2027-technical-papers
+    website: https://conf.researchr.org/home/msr-2027
     schedule:
       - location: Dublin, Ireland
         dates: Apr 26-27, 2027
+    note: Industry and Mining Challenge submission dates are in AoE (UTC-12); their CFPs do not state a clock time.
     deadlines:
       - label: Abstract
         date: 2026-10-20
@@ -1227,6 +1413,20 @@ conferences:
         date: 2026-10-23
         time_label: 11:59PM AOE
         time_24: "23:59"
+        utc_offset: "-12:00"
+      # https://2027.msrconf.org/track/msr-2027-industry-track
+      - label: Industry submission
+        date: 2026-12-18
+        time_label: AOE
+        utc_offset: "-12:00"
+      # https://2027.msrconf.org/track/msr-2027-mining-challenge
+      - label: Mining Challenge abstract
+        date: 2026-12-18
+        time_label: AOE
+        utc_offset: "-12:00"
+      - label: Mining Challenge paper
+        date: 2026-12-23
+        time_label: AOE
         utc_offset: "-12:00"
 
   - id: gecco-2024

@@ -28,6 +28,14 @@ I plan to redesign our lab's scientific story. However, it has been much slower 
 
 {{< tabs "uniqueid" >}}
 
+{{< tab "Dec" >}}
+
+- We have a paper accepted to [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/). In this paper, Shengbo proposed a batch Bayesian optimization framework that addresses deferred feedback through uncertainty-aware decision distributions in weight space for parallel experimental design. Congratulations to Shengbo! <i class='fa fa-calendar' style='font-size:19px'></i> Dec 2
+
+- I have been invited to join the Editorial Board of IEEE Transactions on Evolutionary Computation. It is my great honor and pleasure to serve our computational intelligence community and help shape the bridge with biology. <i class='fa fa-calendar' style='font-size:19px'></i> Dec 1
+
+{{< /tab >}}
+
 {{< tab "Oct" >}}
 
 - We have secured [BBSRC/UKRI funding](/docs/research/grants/) to develop robust biological foundation models and FAIR data resources for engineering biology. The project will connect AI-driven biological design with experimental validation at the Earlham Institute. <i class='fa fa-calendar' style='font-size:19px'></i> Oct 14

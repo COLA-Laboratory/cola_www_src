@@ -155,6 +155,21 @@ Joseph Billingsley{{< student_mark >}}, **<ins>Ke Li</ins>**, Geyong Min, Nektar
 
 ### <i class='fas fa-broadcast-tower' style='font-size:18px'></i> In press
 
+- Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design<br>
+Shengbo Wang{{< student_mark >}}, **<ins>Ke Li</ins>**<br>
+Proc. of the 41st Annual AAAI Conference on Artificial Intelligence [(AAAI'27)](https://aaai.org/conference/aaai/aaai-27/)<br>
+{{< paper_meta
+  slug="traveling-light-a-bayesian-optimization-layer-for-parallel-experimental-design"
+  abstract_file="/content/docs/research/abstract/abstract_WangL27.txt"
+  bib_file="/content/bib/WangL27.bib"
+  show_abs="true"
+  show_pdf="true"
+  show_bib="true"
+  show_code="true"
+  metric="&asymp; 13.2%"
+  show_citation="false"
+>}}
+
 - Batch Multi-fidelity Bayesian Optimization via Nonlinear Autoregressive Gaussian Process<br>
 Fan Li{{< student_mark >}}, Shuang Li{{< student_mark >}}, Ziyuan Zhou, Yikun He, Jue Jiang, **<ins>Ke Li</ins>**<br>
 IEEE Trans. Evolutionary Computation (TEVC)<br>
@@ -163,7 +178,9 @@ IEEE Trans. Evolutionary Computation (TEVC)<br>
   abstract_file="/content/docs/research/abstract/abstract_LiLZHJL26.txt"
   bib_file="/content/bib/LiLZHJL26.bib"
   show_abs="true"
+  show_pdf="true"
   show_bib="true"
+  show_code="true"
 >}}
 
 - TANGO: RNA Topology and Geometry Co-Design<br>
