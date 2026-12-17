@@ -3,6 +3,23 @@
 
 active:
   -
+    title: "VERSE: Verifiable and Revisable AI Explanations for Scientific Discovery"
+    funder_html: "<a href=\"https://www.ukri.org/opportunity/next-generation-artificial-intelligence-ai-explainable-ai/\">EPSRC Next Generation AI: Explainable AI</a>"
+    logo_src: "/media/epsrc_logo.png"
+    logo_alt: "EPSRC logo"
+    detail_rows:
+      -
+        items:
+          -
+            icon: "street-view"
+            html: "PI"
+          -
+            icon: "money"
+            html: "&pound;596,901"
+          -
+            icon: "calendar-o"
+            html: "2027&ndash;2029"
+  -
     title: "Building BioAI Capability: Robust Foundation Models and FAIR Data for Engineering Biology"
     funder_html: "BBSRC/UKRI"
     logo_src: "/media/bbsrc_logo.png"
